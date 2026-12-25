@@ -24,6 +24,17 @@
 
 ---
 
+
+## 🎬 视频实测
+
+> 2 元档 48 台节点，电信 / 联通 / 移动三网实测 + 4K / ChatGPT / GitHub 实跑，全程零丢包。
+
+- 📺 完整长测：https://youtu.be/bj1b_kQJs_A
+- ⚡ 竖版速看：https://youtu.be/_VGYo-lHtks
+- 🎥 频道（持续更新线路实测）：https://www.youtube.com/@flyingiqchen6492
+
+---
+
 ## 📌 快速导航目录
 
 - [一、2026 稳定机场核心推荐与对比大盘](#一2026-稳定机场核心推荐与对比大盘)
